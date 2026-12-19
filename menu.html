@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+
+    <!-- fonts, dari google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- ikon dari feather icon -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- css style -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+
+    <!-- script js -->
+     <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#" class="navbar-logo">
+            To<span>Kopi</span>
+        </a>
+
+        <div class="navbar-nav">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="navbar-extra">
+            <a href="#" id="search"><i data-feather="search"></i></a>
+            <a href="#" id="shopping-cart"><i data-feather="shopping-cart"></i></a>
+            <a href="#" id="hamburger"><i data-feather="menu"></i></a>
+        </div>
+
+        <div class="search-form">
+            <input type="search" id="search-box" placeholder="search">
+            <label for="search-box"><i data-feather="search"></i></label>
+        </div>
+
+        <div class="cart-drawer">
+            <h2>Keranjang Belanja</h2>
+            <table class="cart-table">
+                <thead>
+                    <tr>
+                        <th>Produk</th>
+                        <th>Harga</th>
+                        <th>Jumlah</th>
+                        <th>Subtotal</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody id="cart-body">
+                    <tr>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>-</td>
+                        <td>-</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p class="cart-total">Total: <span id="cart-total-harga">Rp0</span></p>
+        </div>
+    </header>
+ 
+<main class="main">
+    <section class="menuCoffe">
+        <h2>Menu</h2>
+        <p class="status"></p>
+        <div class="row"></div>
+    </section>
+</main>
+
+    <footer>
+        <div class="social">
+            <a href="#"><i data-feather="instagram"></i></a>
+            <a href="#"><i data-feather="twitter"></i></a>
+            <a href="#"><i data-feather="facebook"></i></a>
+            <a href="#"><i data-feather="youtube"></i></a>
+        </div>
+
+        <div class="links">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        
+        <div class="credit">
+            <p>Created by <a href=""> afifrahman</a>. | &copy; 2026</p>
+        </div>
+    </footer>
+
+    <!-- script feather ikon -->
+    <script>
+      feather.replace();
+    </script>
+</body>
+</html>
